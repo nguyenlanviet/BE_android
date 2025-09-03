@@ -1,0 +1,26 @@
+package com.manager.account.constant;
+
+import lombok.AllArgsConstructor;
+import lombok.Data;
+
+@Data
+@AllArgsConstructor
+public class ResponseCode {
+    public static final String USER_INVALID = "SD001";
+    public static final String USER_INVALID_V2 = "SD002";
+    public static final String UNKNOW = "MG999";
+    public static final String PASS_USED = "SD002";
+    public static final String UPDATE_ERROR = "UP001";
+    public static final String VIDEO_GET_ERROR = "VD001";
+
+    String code;
+    String message;
+
+    public ResponseCode() {
+    }
+
+    public void SUCCESS (){
+        this.code = "00";
+        this.message = "SUCCESS";
+    }
+}
